@@ -1,0 +1,95 @@
+{
+  "set1": [
+    {
+      "question": "Thủ đô của Việt Nam là gì?",
+      "options": ["Hà Nội", "Hồ Chí Minh", "Đà Nẵng", "Hải Phòng"],
+      "answer": "Hà Nội"
+    },
+    {
+      "question": "Ngôn ngữ lập trình nào phổ biến nhất hiện nay?",
+      "options": ["Python", "C++", "Java", "Ruby"],
+      "answer": "Python"
+    },
+    {
+      "question": "Mặt trời mọc hướng nào?",
+      "options": ["Đông", "Tây", "Nam", "Bắc"],
+      "answer": "Đông"
+    },
+    {
+      "question": "Loài chim nào không biết bay?",
+      "options": ["Kiến", "Chim cánh cụt", "Chim én", "Chim bồ câu"],
+      "answer": "Chim cánh cụt"
+    },
+    {
+      "question": "Hệ điều hành nào do Microsoft phát triển?",
+      "options": ["Linux", "Windows", "macOS", "Android"],
+      "answer": "Windows"
+    }
+  ],
+
+  "set2": [
+    {
+      "question": "Nước nào có dân số đông nhất thế giới?",
+      "options": ["Ấn Độ", "Mỹ", "Trung Quốc", "Nga"],
+      "answer": "Trung Quốc"
+    },
+    {
+      "question": "C++ là ngôn ngữ lập trình thuộc loại nào?",
+      "options": [
+        "Hướng đối tượng",
+        "Hướng thủ tục",
+        "Hàm thuần túy",
+        "Kịch bản"
+      ],
+      "answer": "Hướng đối tượng"
+    },
+    {
+      "question": "Hành tinh nào gần Mặt Trời nhất?",
+      "options": ["Sao Hỏa", "Sao Thủy", "Sao Kim", "Trái Đất"],
+      "answer": "Sao Thủy"
+    },
+    {
+      "question": "Ai là tác giả của 'Truyện Kiều'?",
+      "options": ["Nguyễn Du", "Nguyễn Trãi", "Nguyễn Nhật Ánh", "Tô Hoài"],
+      "answer": "Nguyễn Du"
+    },
+    {
+      "question": "Đơn vị đo cường độ dòng điện là gì?",
+      "options": ["Vôn", "Ampe", "Oát", "Ohm"],
+      "answer": "Ampe"
+    }
+  ],
+
+  "set3": [
+    {
+      "question": "Thủ đô của Pháp là gì?",
+      "options": ["Paris", "London", "Berlin", "Rome"],
+      "answer": "Paris"
+    },
+    {
+      "question": "HTML là ngôn ngữ dùng để làm gì?",
+      "options": [
+        "Lập trình web",
+        "Định nghĩa cấu trúc web",
+        "Xử lý dữ liệu",
+        "Thiết kế game"
+      ],
+      "answer": "Định nghĩa cấu trúc web"
+    },
+    {
+      "question": "Số nguyên tố nhỏ nhất là?",
+      "options": ["0", "1", "2", "3"],
+      "answer": "2"
+    },
+    {
+      "question": "Ai là cha đẻ của thuyết tương đối?",
+      "options": ["Newton", "Einstein", "Galileo", "Bohr"],
+      "answer": "Einstein"
+    },
+    {
+      "question": "Màu nào nằm giữa xanh dương và đỏ trong ánh sáng?",
+      "options": ["Vàng", "Xanh lá", "Tím", "Cam"],
+      "answer": "Tím"
+    }
+  ]
+}
